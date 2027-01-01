@@ -8,7 +8,7 @@ function renderTheme() {
   const dark = preference ? preference === 'dark' : system.matches;
   root.dataset.theme = dark ? 'dark' : 'light';
   theme.setAttribute('aria-pressed', String(dark));
-  document.querySelector('meta[name="theme-color"]').content = dark ? '#161B26' : '#F8F5F2';
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#1C2018' : '#FAF8EF';
 }
 
 renderTheme();
@@ -63,14 +63,40 @@ explore.addEventListener('click', () => {
 
 const gallery = document.querySelector('#viewer');
 const links = [...document.querySelectorAll('.preview, .extra')];
+const strip = document.querySelector('#strip');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+function buildStrip() {
+  if (strip.childElementCount) return;
+  links.forEach((link, i) => {
+    const button = document.createElement('button');
+    const thumbnail = new Image(64, 44);
+    thumbnail.alt = '';
+    thumbnail.src = link.href;
+    button.setAttribute('aria-label', link.dataset.caption || link.closest('figure').querySelector('figcaption').textContent);
+    button.append(thumbnail);
+    button.onclick = () => present(i);
+    strip.append(button);
+  });
+}
 let index = 0;
 function present(i) {
   index = (i + links.length) % links.length;
   const link = links[index];
-  const image = gallery.querySelector('img');
+  const image = gallery.querySelector('.canvas img');
   const label = link.dataset.caption || link.closest('figure').querySelector('figcaption').textContent;
   image.alt = link.querySelector('img')?.alt || label;
   image.src = link.href;
+  buildStrip();
+  for (const button of strip.children) button.removeAttribute('aria-current');
+  const active = strip.children[index];
+  active.setAttribute('aria-current', 'true');
+  if (strip.contains(document.activeElement)) active.focus({preventScroll: true});
+  requestAnimationFrame(() => {
+    if (gallery.open) active.scrollIntoView({block: 'nearest', inline: 'center'});
+  });
+  if (!reducedMotion.matches && image.animate) {
+    image.animate([{opacity: .65, transform: 'scale(.985)'}, {opacity: 1, transform: 'scale(1)'}], {duration: 220, easing: 'ease-out'});
+  }
   document.querySelector('#caption').textContent = (index+1) + ' / ' + links.length + ' — ' + label;
   document.querySelector('#original').href = link.href;
 }
@@ -84,6 +110,9 @@ document.querySelector('#close').onclick = () => gallery.close();
 document.querySelector('#previous').onclick = () => present(index-1);
 document.querySelector('#next').onclick = () => present(index+1);
 gallery.addEventListener('keydown', e => {
+  if (['Home', 'End', 'ArrowLeft', 'ArrowRight'].includes(e.key)) e.preventDefault();
+  if (e.key === 'Home') present(0);
+  if (e.key === 'End') present(links.length-1);
   if (e.key === 'ArrowLeft') present(index-1);
   if (e.key === 'ArrowRight') present(index+1);
 });
@@ -91,7 +120,7 @@ gallery.addEventListener('click', e => {
   if (e.target === gallery && !gallery.matches(':hover')) gallery.close();
 });
 
-if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
