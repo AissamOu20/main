@@ -1,455 +1,228 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aissam Ougunir</title>
-    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="./assets/css/aos.css" />
-    <link rel="stylesheet" href="./assets/css/line-awesome.min.css" />
-    <link rel="stylesheet" href="./assets/css/style.css" />
-  </head>
-
-  <body data-bs-spy="scroll" data-bs-target=".navbar">
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-      <div class="container flex-lg-column">
-        <a class="navbar-brand mx-lg-auto mb-lg-4" href="#">
-          <span class="h3 fw-bold d-block d-lg-none">Aissam Ougunir</span>
-          <img
-            src="./assets/images/person.png"
-            class="d-none d-lg-block rounded-circle"
-            alt=""
-          />
-        </a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto flex-lg-column text-lg-center">
-            <li class="nav-item">
-              <a class="nav-link" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#services">Services</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#work">Work</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact</a>
-            </li>
-          </ul>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F8F5F2">
+  <title>Aissam Ougunir | Mobile, web &amp; data projects</title>
+  <meta name="description" content="Explore Aissam Ougunir’s Flutter and React interfaces, data engineering projects, sentiment analysis previews and SQL dashboards.">
+  <meta property="og:title" content="Aissam Ougunir | Mobile, web &amp; data">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Mobile and web development, data engineering and AI interfaces by Aissam Ougunir.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./site.css?v=2">
+  <script src="./site.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="#main"><img src="./mark.svg" alt="" width="40" height="40">Aissam Ougunir</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" hidden aria-label="Dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path class="moon" d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/>
+        <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g>
+      </svg>
+    </button>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name" translate="no">Aissam<br>Ougunir</h1>
+        <p class="role">Mobile, web &amp; data engineering</p>
+        <p>I build mobile apps in Flutter and web interfaces in React. I also work on data pipelines and tools that make SQL results and AI predictions easier to understand.</p>
+        <div class="actions"><a class="primary" href="#projects">Explore projects</a><a href="https://github.com/AissamOu20">GitHub profile</a></div>
+      </div>
+      <div class="showcase">
+        <div id="portrait">
+          <svg viewBox="0 0 560 460" class="ribbons" fill="none" aria-hidden="true">
+          <defs><linearGradient id="thread" x2="1" y2="0"><stop stop-color="#8FAFC8"/><stop offset=".54" stop-color="#B6C2D4"/><stop offset="1" stop-color="#FFA68F"/></linearGradient></defs>
+          <g stroke="url(#thread)" stroke-width="1.35"><path d="M5 238C135 465 376 -140 555 96"/>
+<path d="M5 243C140 457 369 -128 555 103"/>
+<path d="M5 248C145 449 362 -116 555 110"/>
+<path d="M5 253C150 441 355 -104 555 117"/>
+<path d="M5 258C155 433 348 -92 555 124"/>
+<path d="M5 263C160 425 341 -80 555 131"/>
+<path d="M5 268C165 417 334 -68 555 138"/>
+<path d="M5 273C170 409 327 -56 555 145"/>
+<path d="M5 278C175 401 320 -44 555 152"/>
+<path d="M5 283C180 393 313 -32 555 159"/>
+<path d="M5 288C185 385 306 -20 555 166"/>
+<path d="M5 293C190 377 299 -8 555 173"/>
+<path d="M5 298C195 369 292 4 555 180"/>
+<path d="M5 303C200 361 285 16 555 187"/>
+<path d="M5 308C205 353 278 28 555 194"/>
+<path d="M5 313C210 345 271 40 555 201"/>
+<path d="M5 318C215 337 264 52 555 208"/>
+<path d="M5 323C220 329 257 64 555 215"/>
+<path d="M5 328C225 321 250 76 555 222"/>
+<path d="M5 333C230 313 243 88 555 229"/>
+<path d="M5 338C235 305 236 100 555 236"/>
+<path d="M5 343C240 297 229 112 555 243"/></g></svg>
+          <img src="./media/portrait.webp" width="343" height="343" fetchpriority="high" alt="Aissam Ougunir">
+        </div>
+        <figure hidden id="flow" data-stage="catalog">
+        <svg class="diagram" viewBox="0 0 520 398" aria-hidden="true">
+          <defs>
+            <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="currentColor" opacity=".24"/></pattern>
+            <linearGradient id="edge"><stop stop-color="#526884"/><stop offset=".5" stop-color="#8FAFC8"/><stop offset=".501" stop-color="#35435a"/><stop offset="1" stop-color="#596e83"/></linearGradient>
+            <linearGradient id="plane" x2="1" y2="1"><stop stop-color="#404e63"/><stop offset="1" stop-color="#161B26"/></linearGradient>
+            <g id="plate" stroke="#8FAFC8" stroke-linejoin="round">
+              <path fill="url(#edge)" d="M-166 0v13L0 96l166-83V0Z"/>
+              <path fill="url(#plane)" d="M-166 0 0-83 166 0 0 83Z"/>
+              <path d="M-151 0 0-75 151 0 0 75Z" fill="none" opacity=".35"/>
+              <path d="M-139 20l22 11m4 2 6 3" stroke="#FFA68F" stroke-width="3"/>
+            </g>
+            <g id="row" fill="currentColor"><rect x="0" width="16" height="16" rx="3"/><rect x="21" width="16" height="16" rx="3"/><rect x="42" width="16" height="16" rx="3"/><rect x="63" width="16" height="16" rx="3"/><rect x="84" width="16" height="16" rx="3"/><rect x="105" width="16" height="16" rx="3"/></g>
+          </defs>
+          <rect width="520" height="398" fill="url(#dots)"/>
+          <g stroke="currentColor" fill="none" opacity=".6">
+            <path d="M8 88 125 146V264l-84 42M491 80l-97 49v125l106 53M21 197l64-32m417 38-62-31-45 23"/>
+            <circle cx="41" cy="306" r="5"/><circle cx="491" cy="80" r="5"/><circle cx="21" cy="197" r="5"/>
+          </g>
+          <g transform="translate(260 278)" class="report">
+            <use href="#plate"/>
+            <g transform="matrix(1 .5 -1 .5 0 -58)" fill="currentColor">
+              <path d="M0 0h110v6H0Zm0 20h64v12H0Zm0 22h95v12H0Zm0 22h48v12H0Zm0 22h80v12H0Z"/>
+            </g>
+          </g>
+          <g transform="translate(260 190)" class="request">
+            <use href="#plate"/>
+            <g stroke="currentColor" stroke-width="4" fill="none">
+              <path d="M-110 0h45l40 20h50L65 0h45M-65 0l40-20h50L65 0M0-20V20"/>
+              <circle cx="-110" r="7"/><circle cx="110" r="7"/>
+            </g>
+          </g>
+          <g transform="translate(260 102)" class="catalog">
+            <use href="#plate"/>
+            <g transform="matrix(1 .5 -1 .5 0 -60)">
+              <use href="#row"/><use href="#row" y="21" opacity=".82"/><use href="#row" y="42"/>
+              <use href="#row" y="63" opacity=".65"/><use href="#row" y="84"/><use href="#row" y="105" opacity=".8"/>
+            </g>
+          </g>
+        </svg>
+        <figcaption>
+          <div role="group" aria-label="Explore the SentimentCommerce data flow" hidden>
+            <button data-step="catalog" aria-pressed="true">Catalog</button>
+            <button data-step="request" aria-pressed="false">Request</button>
+            <button data-step="report" aria-pressed="false">Report</button>
+          </div>
+          <p aria-live="polite" id="description">SentimentCommerce loads products, requests analysis and shows a sample report.</p>
+        </figcaption>
+      </figure>
+        <div class="switch glass" role="group" aria-label="Hero view" hidden>
+          <button aria-controls="portrait" aria-pressed="true">Portrait</button>
+          <button aria-controls="flow" aria-pressed="false">Data flow</button>
         </div>
       </div>
-    </nav>
-    <!-- //NAVBAR -->
-
-    <!-- CONTENT WRAPPER -->
-    <div id="content-wrapper">
-      <!-- HOME -->
-      <section id="home" class="full-height px-lg-5">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10">
-              <h1 class="display-4 fw-bold" data-aos="fade-up">
-                I'M A <span class="text-brand">WEB/MOBILE DEVELEPPER</span>
-              </h1>
-              <p class="lead mt-2 mb-4" data-aos="fade-up" data-aos-delay="300">
-                <b class="h1">"</b> I'm Aissam Ougunir, a mobile and web
-                developer dedicated to crafting high-performing and delightful
-                experiences tailored for conversion-focused results.<b
-                  class="h1"
-                  >"</b
-                >
-              </p>
-              <div data-aos="fade-up" data-aos-delay="600">
-                <a href="#work" class="btn btn-brand me-3">Explore My Work</a>
-                <a href="#" class="link-custom">Call:(212)675752817</a>
-              </div>
-            </div>
-          </div>
+    </section>
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <article id="shop">
+        <figure>
+          <a class="preview glass" href="./media/shop.webp" aria-label="Enlarge Mobile shopping preview">
+            <img src="./media/shop.webp" width="1440" height="1080" loading="lazy" decoding="async" alt="Three phone mockups showing clothes, a product photo and shopping results">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>Archived visual from my original portfolio</figcaption>
+        </figure>
+        <div><h3>Mobile shopping</h3>
+          <p class="tools">Flutter, Dart</p>
+          <p>I built a mobile shopping interface with Flutter and Dart. My earlier portfolio pairs the project with this three-screen design showing a catalog, product view and search results.</p>
+          <a class="extra" href="./media/store.webp" data-caption="Additional storefront mockup from the portfolio archive">View another storefront layout</a>
+          
+          
+          
         </div>
-      </section>
-      <!-- //HOME -->
+      </article>
 
-      <section id="about" class="full-height px-lg-5">
-        <div class="container">
-          <div class="row pb-4" data-aos="fade-up">
-            <div class="col-lg-8">
-              <h6 class="text-brand">ABOUT</h6>
-              <h1>Skills & Programming Languages</h1>
-            </div>
-          </div>
-
-          <div class="row gy-5">
-            <div class="col-lg-6">
-              <h3 class="mb-4" data-aos="fade-up" data-aos-delay="300">
-                Skills
-              </h3>
-              <div class="row gy-4">
-                <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                  <div class="bg-base p-4 rounded-4 shadow-effect about">
-                    <h4>Problem Solving</h4>
-                    <p class="text-brand mb-2">
-                      Master the art of problem-solving and critical thinking.
-                    </p>
-                    <p class="mb-0">
-                      Being able to solve complex problems efficiently is
-                      crucial in software development.
-                    </p>
-                  </div>
-                </div>
-
-                <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                  <div class="bg-base p-4 rounded-4 shadow-effect about">
-                    <h4>Communication</h4>
-                    <p class="text-brand mb-2">
-                      Effectively convey ideas and collaborate with team
-                      members.
-                    </p>
-                    <p class="mb-0">
-                      Strong communication skills are essential for successful
-                      teamwork and project management.
-                    </p>
-                  </div>
-                </div>
-
-                <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                  <div class="bg-base p-4 rounded-4 shadow-effect about">
-                    <h4>Attention to Detail</h4>
-                    <p class="text-brand mb-2">
-                      Pay close attention to details and ensure quality in every
-                      aspect.
-                    </p>
-                    <p class="mb-0">
-                      Attention to detail is vital for delivering polished and
-                      error-free software products.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-6">
-              <h3 class="mb-4" data-aos="fade-up" data-aos-delay="300">
-                Programming Languages
-              </h3>
-              <div class="row gy-4">
-                <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                  <div class="bg-base p-4 rounded-4 shadow-effect about">
-                    <h4>JavaScript</h4>
-                    <p class="text-brand mb-2">
-                      Frontend development and dynamic web applications.
-                    </p>
-                    <p class="mb-0">
-                      JavaScript is the backbone of modern web development, used
-                      for creating interactive user interfaces and dynamic web
-                      content.
-                    </p>
-                  </div>
-                </div>
-
-                <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                  <div class="bg-base p-4 rounded-4 shadow-effect about">
-                    <h4>HTML/CSS</h4>
-                    <p class="text-brand mb-2">
-                      Building and styling web pages.
-                    </p>
-                    <p class="mb-0">
-                      HTML and CSS are essential for designing and structuring
-                      web pages, providing the foundation for web development.
-                    </p>
-                  </div>
-                </div>
-
-                <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                  <div class="bg-base p-4 rounded-4 shadow-effect about">
-                    <h4>Dart & Flutter</h4>
-                    <p class="text-brand mb-2">
-                      Cross-platform app development.
-                    </p>
-                    <p class="mb-0">
-                      Dart is a programming language used to build mobile,
-                      desktop, and web applications, while Flutter is a UI
-                      toolkit for building natively compiled applications for
-                      mobile, web, and desktop from a single codebase.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+      <article id="analysis">
+        <figure>
+          <a class="preview glass" href="./media/analysis.webp" aria-label="Enlarge SentimentCommerce preview">
+            <img src="./media/analysis.webp" width="1224" height="384" loading="lazy" decoding="async" alt="Sample sentiment report showing positive, neutral and negative feedback and grouped keywords">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>React report rendered with sample scores</figcaption>
+        </figure>
+        <div><h3>SentimentCommerce</h3>
+          <p class="tools">React, Tailwind CSS, Fetch API</p>
+          <p>I built the storefront and review interface for a collaborative Big Data project. The client filters products and sends analysis requests. The backend and NLP pipeline were handled by other contributors.</p>
+          <a href="https://github.com/AissamOu20/projet-ecommerce-bigdata">View SentimentCommerce on GitHub</a>
+          <button type="button" class="flow-link" hidden>Explore data flow</button>
+          
         </div>
-      </section>
+      </article>
 
-      <!-- //ABOUT -->
-
-      <!-- SERVICES -->
-      <section id="services" class="full-height px-lg-5">
-        <div class="container">
-          <div class="row pb-4" data-aos="fade-up">
-            <div class="col-lg-8">
-              <h6 class="text-brand">SERVICES</h6>
-              <h1>Services That I Provide</h1>
-            </div>
-          </div>
-
-          <div class="row gy-4">
-            <!-- Existing service -->
-            <div class="col-md-4" data-aos="fade-up">
-              <div class="service p-4 bg-base rounded-4 shadow-effect">
-                <div class="iconbox rounded-4">
-                  <i class="las la-mobile"></i>
-                </div>
-                <h5 class="mt-4 mb-2">Mobile Applications</h5>
-                <p>
-                  I craft high-performing and delightful experiences tailored
-                  and conversion-focused
-                </p>
-              </div>
-            </div>
-
-            <!-- Existing service -->
-            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-              <div class="service p-4 bg-base rounded-4 shadow-effect">
-                <div class="iconbox rounded-4">
-                  <i class="las la-laptop-code"></i>
-                </div>
-                <h5 class="mt-4 mb-2">Web Development</h5>
-                <!-- Adjusted service title -->
-                <p>
-                  I specialize in developing responsive and user-friendly
-                  websites optimized for performance and conversion.
-                </p>
-              </div>
-            </div>
-
-            <!-- Additional service 1: Bug Fix -->
-            <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
-              <div class="service p-4 bg-base rounded-4 shadow-effect">
-                <div class="iconbox rounded-4">
-                  <i class="las la-bug"></i>
-                  <!-- Changed icon to "la-bug" for bug icon -->
-                </div>
-                <h5 class="mt-4 mb-2">Bug Fix</h5>
-                <!-- Adjusted service title -->
-                <p>
-                  I troubleshoot and fix bugs in applications and websites to
-                  ensure smooth functionality and user experience.
-                </p>
-              </div>
-            </div>
-
-            <!-- Additional service 2 -->
-            <div class="col-md-4" data-aos="fade-up" data-aos-delay="900">
-              <div class="service p-4 bg-base rounded-4 shadow-effect">
-                <div class="iconbox rounded-4">
-                  <i class="las la-cogs"></i>
-                  <!-- Changed icon to "la-cogs" for configuration icon -->
-                </div>
-                <h5 class="mt-4 mb-2">Custom Solutions</h5>
-                <!-- Adjusted service title -->
-                <p>
-                  I design and implement tailor-made solutions to address
-                  specific needs and challenges, ensuring optimal performance
-                  and efficiency.
-                </p>
-              </div>
-            </div>
-
-            <!-- Additional service 3 -->
-            <div class="col-md-4" data-aos="fade-up" data-aos-delay="1200">
-              <div class="service p-4 bg-base rounded-4 shadow-effect">
-                <div class="iconbox rounded-4">
-                  <i class="las la-chart-line"></i>
-                  <!-- Changed icon to "la-chart-line" for analytics icon -->
-                </div>
-                <h5 class="mt-4 mb-2">Analytics Integration</h5>
-                <!-- Adjusted service title -->
-                <p>
-                  I integrate powerful analytics tools to track user behavior
-                  and optimize performance, helping businesses make informed
-                  decisions.
-                </p>
-              </div>
-            </div>
-
-            <!-- Additional service 4 -->
-            <div class="col-md-4" data-aos="fade-up" data-aos-delay="1500">
-              <div class="service p-4 bg-base rounded-4 shadow-effect">
-                <div class="iconbox rounded-4">
-                  <i class="las la-paint-brush"></i>
-                  <!-- Changed icon to "la-paint-brush" for design icon -->
-                </div>
-                <h5 class="mt-4 mb-2">UI/UX Design</h5>
-                <!-- Adjusted service title -->
-                <p>
-                  I create intuitive and visually appealing user interfaces to
-                  enhance user satisfaction and engagement.
-                </p>
-              </div>
-            </div>
-          </div>
+      <article id="sql16">
+        <figure>
+          <a class="preview glass" href="./media/sql16.webp" aria-label="Enlarge SQL window functions preview">
+            <img src="./media/sql16.webp" width="1360" height="870" loading="lazy" decoding="async" alt="SQL presentation showing monthly sales totals and product rankings">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>Dashboard slide from the interactive guide</figcaption>
+        </figure>
+        <div><h3>SQL window functions</h3>
+          <p class="tools">SQL, JavaScript, business intelligence</p>
+          <p>I use order data to show how rankings and moving averages work without losing individual rows. The 18-slide interactive guide includes an annotated query and a results dashboard.</p>
+          <a href="https://github.com/AissamOu20/bi_pr">View SQL window functions on GitHub</a>
+          
+          <a class="extra" href="./media/sql9.webp" data-caption="Comparing RANK and DENSE_RANK in the SQL guide">View ranking example</a>
         </div>
-      </section>
+      </article>
 
-      <section id="work" class="full-height px-lg-5">
-        <div class="container">
-          <div class="row pb-4" data-aos="fade-up">
-            <div class="col-lg-8">
-              <h6 class="text-brand">WORK</h6>
-              <h1>My Recent Projects</h1>
-            </div>
-          </div>
-
-          <div class="row gy-4">
-            <div class="col-md-6" data-aos="fade-up">
-              <div class="card-custom rounded-4 bg-base shadow-effect work">
-                <div class="card-custom-image rounded-4">
-                  <img
-                    class="rounded-4"
-                    src="./assets/images/project-1.png"
-                    alt=""
-                  />
-                </div>
-                <div class="card-custom-content p-4">
-                  <h4>E-commerce App</h4>
-                  <p>
-                    Experience the future of online shopping with our responsive
-                    e-commerce app built with Flutter and Dart.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-              <div class="card-custom rounded-4 bg-base shadow-effect work">
-                <div class="card-custom-image rounded-4">
-                  <img
-                    class="rounded-4"
-                    src="./assets/images/project-2.png"
-                    alt=""
-                  />
-                </div>
-                <div class="card-custom-content p-4">
-                  <h4>Travel Guideline Website</h4>
-                  <p>
-                    Crafted using CSS for styling and Bootstrap for dynamic
-                    functionality.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+      <article id="cb4">
+        <figure>
+          <a class="preview glass" href="./media/cb4.webp" aria-label="Enlarge Couchbase dashboard preview">
+            <img src="./media/cb4.webp" width="1440" height="689" loading="lazy" decoding="async" alt="Couchbase Query Workbench reporting successful index creation">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>Couchbase setup in Query Workbench</figcaption>
+        </figure>
+        <div><h3>Couchbase dashboard</h3>
+          <p class="tools">Python, Streamlit, Pandas, N1QL</p>
+          <p>I co-developed a dashboard for running four types of queries. Users can retrieve documents, join records, compare statistics and transform strings in interactive tables.</p>
+          <a href="https://github.com/AissamOu20/couchbase-dashboard">View Couchbase dashboard on GitHub</a>
+          
+          
         </div>
-      </section>
+      </article>
 
-      <!-- //WORK -->
-
-      <!-- CONTACT -->
-      <section id="contact" class="full-height px-lg-5">
-        <div class="container">
-          <div class="row justify-content-center text-center">
-            <div class="col-lg-8 pb-4" data-aos="fade-up">
-              <h6 class="text-brand">CONTACT</h6>
-              <h1>Interested in working together? Let's talk</h1>
-            </div>
-
-            <div class="col-lg-8" data-aos="fade-up" data-aos-delay="300">
-              <form
-                action="https://formsubmit.co/aissamougunir2@gmail.com"
-                method="POST"
-                class="row g-lg-3 gy-3"
-              >
-                <div class="form-group col-md-6">
-                  <input
-                    type="text"
-                    class="form-control"
-                    name="name"
-                    placeholder="Enter your name"
-                    required
-                  />
-                </div>
-                <div class="form-group col-md-6">
-                  <input
-                    type="email"
-                    class="form-control"
-                    name="email"
-                    placeholder="Enter your email"
-                    required
-                  />
-                </div>
-                <div class="form-group col-12">
-                  <input
-                    type="text"
-                    class="form-control"
-                    name="subject"
-                    placeholder="Enter subject"
-                    required
-                  />
-                </div>
-                <div class="form-group col-12">
-                  <textarea
-                    name="message"
-                    rows="4"
-                    class="form-control"
-                    placeholder="Enter your message"
-                    required
-                  ></textarea>
-                </div>
-                <div class="form-group col-12 d-grid">
-                  <button type="submit" class="btn btn-brand">
-                    Contact me
-                  </button>
-                </div>
-              </form>
-            </div>
-          </div>
+      <article id="travel">
+        <figure>
+          <a class="preview glass" href="./media/travel.webp" aria-label="Enlarge Travel guide preview">
+            <img src="./media/travel.webp" width="800" height="600" loading="lazy" decoding="async" alt="Travel website layout with destination photography, packages and articles">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>Archived web layout from my original portfolio</figcaption>
+        </figure>
+        <div><h3>Travel guide</h3>
+          <p class="tools">HTML, CSS, Bootstrap</p>
+          <p>I worked on a responsive travel website using Bootstrap. The archived layout brings destinations, tour packages and travel articles together in a single browsing experience.</p>
+          
+          
+          
         </div>
-      </section>
-      <!-- //CONTACT -->
-
-      <!-- FOOTER -->
-      <footer class="py-5 px-lg-5">
-        <div class="container">
-          <div class="row gy-4 justify-content-between">
-            <div class="col-12">
-              <div class="social-icons">
-                <a href="https://www.facebook.com/Aissam.Og/"
-                  ><i class="lab la-facebook"></i
-                ></a>
-                <a href="#"><i class="lab la-instagram"></i></a>
-                <a href="https://www.fiverr.com/aissam2?up_rollout=true"
-                  ><i class="fiverr">fi</i></a
-                >
-                <a href="https://github.com/AissamOu20"
-                  ><i class="lab la-github"></i
-                ></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </footer>
-      <!-- //FOOTER -->
-    </div>
-    <!-- //CONTENT WRAPPER -->
-
-    <script src="./assets/js/bootstrap.bundle.min.js"></script>
-    <script src="./assets/js/aos.js"></script>
-    <script src="./assets/js/main.js"></script>
-  </body>
+      </article>
+    </section>
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <dl>
+        <dt>Mobile development</dt><dd>Flutter and Dart for cross-platform interfaces, Provider for state management and Flame for game development.</dd>
+        <dt>Web development</dt><dd>React, JavaScript, HTML, CSS, Bootstrap and Tailwind CSS. I connect frontends to REST APIs using Fetch.</dd>
+        <dt>Big Data</dt><dd>Python, Apache Kafka, Spark, MinIO and Docker for ingestion, streaming, batch processing and data quality checks.</dd>
+        <dt>Analytics &amp; AI</dt><dd>SQL window functions, Couchbase N1QL, Pandas and Streamlit. I build interfaces for requesting analysis and presenting sentiment results.</dd>
+      </dl>
+    </section>
+  </main>
+  <dialog id="viewer" aria-label="Project gallery">
+    <div class="toolbar"><button id="previous">Previous</button><button id="next">Next</button><button id="close" autofocus>Close</button></div>
+    <div class="canvas"><img alt="" width="1440" height="1080"></div>
+    <p id="caption" aria-live="polite"></p>
+    <a id="original">Open full image</a>
+  </dialog>
+  <footer id="contact"><h2>Get in touch</h2><a href="mailto:aissamougunir2@gmail.com">aissamougunir2@gmail.com</a><a href="https://github.com/AissamOu20">GitHub</a></footer>
+</body>
 </html>
