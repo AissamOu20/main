@@ -1,0 +1,53 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="344" height="176" viewBox="0 0 344 176" role="img">
+<title>What I Build</title><style>
+svg{--ink:#20241f;--gold:#745829;--line:#b3b29f;--peak:#55391a;--mid:#505641}
+@media(prefers-color-scheme:dark){
+ svg{--ink:#f6f3e9;--gold:#c2a878;--line:#464c41;--peak:#fff0c8;--mid:#c4c7af}
+}
+text{font-family:system-ui,sans-serif;fill:var(--ink);font-variant-numeric:tabular-nums}
+.mono{font-family:Consolas,"Liberation Mono",monospace;fill:var(--gold)}
+.mid{fill:var(--mid)}
+.kafka path{fill:#231f20}
+@media(prefers-color-scheme:dark){
+ .kafka path{fill:#fff}
+ .pandas path[fill="#130754"]{fill:#fff}
+}
+.pieces,.flash{display:none}
+.cell{fill:var(--gold)}
+svg:target *{animation:none!important}
+svg:target .pieces,svg:target .flash{display:none}
+@keyframes settle{
+ 0%{opacity:.34;transform:translate(var(--x),var(--y)) scale(.75)}
+ 64%{opacity:1}
+ 100%{opacity:1;transform:translate(0,0)}
+}
+@keyframes assemble{
+ 0%{opacity:0;transform:translate(-12px,16px);fill:#c2a878}
+ 50%{opacity:1;fill:var(--peak)}
+ 100%{opacity:1;transform:translate(0,0);fill:var(--gold)}
+}
+@keyframes finish{from{opacity:0}to{opacity:1}}
+@keyframes land{
+ 0%{opacity:0;transform:translateY(14px) scale(.45)}
+ 70%{opacity:1;transform:translateY(-2px) scale(1.04)}
+ 100%{opacity:1;transform:none}
+}
+@keyframes arrive{from{opacity:0;transform:translate(-10px,5px)}}
+@keyframes pulse{0%,100%{opacity:0}40%,60%{opacity:1}}
+@keyframes grow{from{transform:scaleX(0)}}
+
+@media(prefers-reduced-motion:no-preference){
+ .pieces,.flash{display:inline}
+ .pieces{animation:finish .2s 2.04s reverse forwards}
+ .resolved{animation:finish .2s 2s both}
+ .tile{animation:settle .9s cubic-bezier(.33,0,.14,1) var(--t) both}
+ .cell{animation:assemble .5s ease-out var(--t) both}
+ .in,.bar,.flash,.logo,.light{transform-box:fill-box;transform-origin:center;animation:arrive .52s ease-out var(--t) both}
+ .bar{transform-origin:left center;animation-name:grow}
+ .flash{animation-name:pulse}
+ .logo{animation-name:land;animation-duration:.68s}
+ .light{animation-name:finish;animation-duration:.34s}
+}
+</style>
+<g class="bar" style="--t:320ms"><path d="M106 21h132" stroke="var(--line)" stroke-width="2" fill="none" stroke-linejoin="round"/></g><g class="bar" style="--t:1440ms"><path d="M106 115h132" stroke="var(--line)" stroke-width="2" fill="none" stroke-linejoin="round"/></g><g class="light" style="--t:880ms"><path d="M172 21v94" stroke="var(--line)" stroke-width="2" fill="none" stroke-linejoin="round"/></g><g class="logo" style="--t:80ms"><g transform="translate(86 21)"><path d="M-9 -15h18v30h-18zM-3 11h6" stroke="var(--gold)" stroke-width="2" fill="none" stroke-linejoin="round"/></g></g><g class="in" style="--t:320ms"><text x="86" y="56" class="" text-anchor="middle" font-size="16" font-weight="600">Mobile</text><text x="86" y="75" class="mid" text-anchor="middle" font-size="16" font-weight="450">Development</text></g><g class="logo" style="--t:640ms"><g transform="translate(258 21)"><path d="M-16 -12h32v24h-32zM-16 -5h32M-12 -9h3m3 0h3M-5 0l-4 4 4 4M5 0l4 4-4 4" stroke="var(--gold)" stroke-width="2" fill="none" stroke-linejoin="round"/></g></g><g class="in" style="--t:880ms"><text x="258" y="56" class="" text-anchor="middle" font-size="16" font-weight="600">Web</text><text x="258" y="75" class="mid" text-anchor="middle" font-size="16" font-weight="450">Applications</text></g><g class="logo" style="--t:1200ms"><g transform="translate(86 115)"><path d="M-13 -9l13 -6 13 6-13 6zM-13 -2l13 6 13-6M-13 5l13 6 13-6" stroke="var(--gold)" stroke-width="2" fill="none" stroke-linejoin="round"/></g></g><g class="in" style="--t:1440ms"><text x="86" y="150" class="" text-anchor="middle" font-size="16" font-weight="600">Data</text><text x="86" y="169" class="mid" text-anchor="middle" font-size="16" font-weight="450">Engineering</text></g><g class="logo" style="--t:1760ms"><g transform="translate(258 115)"><path d="M-11 -9L0 0-11 9M0 0L11 -9M0 0L11 9M0 -14V14" stroke="var(--gold)" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="-11" cy="-9" r="3.2" fill="var(--gold)"/><circle cx="-11" cy="9" r="3.2" fill="var(--gold)"/><circle cx="0" cy="-14" r="3.2" fill="var(--gold)"/><circle cx="0" cy="14" r="3.2" fill="var(--gold)"/><circle cx="0" cy="0" r="3.2" fill="var(--gold)"/><circle cx="11" cy="-9" r="3.2" fill="var(--gold)"/><circle cx="11" cy="9" r="3.2" fill="var(--gold)"/></g></g><g class="in" style="--t:2000ms"><text x="258" y="150" class="" text-anchor="middle" font-size="16" font-weight="600">AI &amp; Machine</text><text x="258" y="169" class="mid" text-anchor="middle" font-size="16" font-weight="450">Learning</text></g>
+</svg>

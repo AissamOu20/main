@@ -1,0 +1,26 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="640" height="204" viewBox="0 0 640 204" role="img">
+<title>AissamOu20 · Aissam Ougunir</title><style>
+svg{--ink:#20241f;--gold:#745829;--line:#b3b29f;--peak:#55391a;--mid:#505641}
+@media(prefers-color-scheme:dark){
+ svg{--ink:#f6f3e9;--gold:#c2a878;--line:#464c41;--peak:#fff0c8;--mid:#c4c7af}
+}
+text{font-family:system-ui,sans-serif;fill:var(--ink);font-variant-numeric:tabular-nums}
+.mono{font-family:Consolas,"Liberation Mono",monospace;fill:var(--gold)}
+.mid{fill:var(--mid)}
+.kafka path{fill:#231f20}
+@media(prefers-color-scheme:dark){
+ .kafka path{fill:#fff}
+ .pandas path[fill="#130754"]{fill:#fff}
+}
+.pieces,.flash{display:none}
+.cell{fill:var(--gold)}
+svg:target *{animation:none!important}
+svg:target .pieces,svg:target .flash{display:none}
+</style>
+<g transform="translate(7 0)" stroke-linejoin="bevel">
+<path fill="#3d4336" stroke="#c2a878" stroke-width="3" d="M13 190l15-28 32-18-11-23 9-48 29-39 34-13 27 15 20 37-7 27-16 30-11 13 24 14 22 33z"/>
+<path fill="#171b17" d="M65 114l18-34 28-29 24 3 23 24-15 4-6 33-19 21-21-5z"/>
+<path fill="#a79975" d="M108 77l29-15 17 17-8 5 3 14-11 4-3 15-16 9-13-5 15-5 7-16 8-3-5-16z"/>
+<path d="M57 112l18-44 39-37m-72 139 42-22 17 20 32-24" fill="none" stroke="#77785d" stroke-width="3"/>
+</g><g transform="translate(205 71.26) scale(0.70678)"><path class="cell" d="M40 40h8v8h-8z"/><path class="cell" d="M30 0h8v8h-8zM40 10h8v8h-8z"/><path class="cell" d="M0 40h8v8h-8zM80 50h8v8h-8zM90 60h8v8h-8z"/><path class="cell" d="M0 10h8v8h-8zM30 40h8v8h-8zM40 50h8v8h-8zM80 20h8v8h-8z"/><path class="cell" d="M20 0h8v8h-8zM40 20h8v8h-8z"/><path class="cell" d="M0 50h8v8h-8zM80 60h8v8h-8zM120 60h8v8h-8z"/><path class="cell" d="M0 20h8v8h-8zM20 40h8v8h-8zM40 60h8v8h-8zM70 20h8v8h-8zM80 30h8v8h-8zM120 30h8v8h-8zM130 40h8v8h-8zM150 60h8v8h-8z"/><path class="cell" d="M10 0h8v8h-8zM40 30h8v8h-8zM80 0h8v8h-8zM140 20h8v8h-8zM210 20h8v8h-8z"/><path class="cell" d="M0 60h8v8h-8zM70 60h8v8h-8zM180 60h8v8h-8z"/><path class="cell" d="M0 30h8v8h-8zM10 40h8v8h-8zM80 40h8v8h-8zM140 60h8v8h-8zM180 30h8v8h-8zM190 40h8v8h-8zM210 60h8v8h-8z"/><path class="cell" d="M130 20h8v8h-8zM150 40h8v8h-8zM160 50h8v8h-8zM200 20h8v8h-8zM260 40h8v8h-8zM280 60h8v8h-8z"/><path class="cell" d="M160 20h8v8h-8zM270 20h8v8h-8zM280 30h8v8h-8z"/><path class="cell" d="M130 60h8v8h-8zM200 60h8v8h-8z"/><path class="cell" d="M140 40h8v8h-8zM190 20h8v8h-8zM210 40h8v8h-8zM220 50h8v8h-8zM250 40h8v8h-8zM270 60h8v8h-8zM300 50h8v8h-8z"/><path class="cell" d="M150 20h8v8h-8zM220 20h8v8h-8zM260 20h8v8h-8zM280 40h8v8h-8zM300 20h8v8h-8zM320 40h8v8h-8zM340 60h8v8h-8z"/><path class="cell" d="M190 60h8v8h-8zM330 20h8v8h-8zM340 30h8v8h-8zM380 0h8v8h-8zM400 20h8v8h-8z"/><path class="cell" d="M200 40h8v8h-8zM260 60h8v8h-8zM300 60h8v8h-8zM360 50h8v8h-8zM370 60h8v8h-8z"/><path class="cell" d="M250 20h8v8h-8zM270 40h8v8h-8zM280 50h8v8h-8zM300 30h8v8h-8zM360 20h8v8h-8z"/><path class="cell" d="M340 40h8v8h-8zM370 0h8v8h-8zM400 30h8v8h-8zM460 50h8v8h-8z"/><path class="cell" d="M240 50h8v8h-8zM250 60h8v8h-8zM460 20h8v8h-8z"/><path class="cell" d="M300 40h8v8h-8zM360 30h8v8h-8zM390 60h8v8h-8zM420 50h8v8h-8zM430 60h8v8h-8zM490 50h8v8h-8zM500 60h8v8h-8z"/><path class="cell" d="M310 20h8v8h-8zM320 30h8v8h-8zM340 50h8v8h-8zM400 40h8v8h-8zM420 20h8v8h-8zM450 50h8v8h-8zM460 60h8v8h-8zM480 10h8v8h-8z"/><path class="cell" d="M390 0h8v8h-8zM400 10h8v8h-8zM460 30h8v8h-8zM500 0h8v8h-8zM520 20h8v8h-8z"/><path class="cell" d="M360 40h8v8h-8zM380 60h8v8h-8zM490 60h8v8h-8zM570 0h8v8h-8zM580 10h8v8h-8z"/><path class="cell" d="M360 10h8v8h-8zM400 50h8v8h-8zM420 30h8v8h-8zM500 40h8v8h-8zM520 60h8v8h-8zM540 40h8v8h-8zM560 60h8v8h-8z"/><path class="cell" d="M460 40h8v8h-8zM490 0h8v8h-8zM540 10h8v8h-8zM580 50h8v8h-8z"/><path class="cell" d="M480 60h8v8h-8zM560 0h8v8h-8zM580 20h8v8h-8z"/><path class="cell" d="M420 40h8v8h-8zM440 60h8v8h-8zM510 60h8v8h-8zM540 50h8v8h-8zM550 60h8v8h-8z"/><path class="cell" d="M510 30h8v8h-8zM540 20h8v8h-8z"/><path class="cell" d="M510 0h8v8h-8zM520 10h8v8h-8zM550 0h8v8h-8zM580 30h8v8h-8z"/><path class="cell" d="M540 30h8v8h-8zM570 60h8v8h-8z"/><path class="cell" d="M580 40h8v8h-8z"/></g><text x="205" y="157" class="" text-anchor="start" font-size="24" font-weight="550">Aissam Ougunir</text>
+</svg>
