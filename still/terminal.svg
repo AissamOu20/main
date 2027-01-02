@@ -1,0 +1,21 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="370" height="32" viewBox="0 0 370 32" role="img">
+<title>End of session</title><style>
+svg{--ink:#20241f;--gold:#745829;--line:#b3b29f;--peak:#55391a;--mid:#505641}
+@media(prefers-color-scheme:dark){
+ svg{--ink:#f6f3e9;--gold:#c2a878;--line:#464c41;--peak:#fff0c8;--mid:#c4c7af}
+}
+text{font-family:system-ui,sans-serif;fill:var(--ink);font-variant-numeric:tabular-nums}
+.mono{font-family:Consolas,"Liberation Mono",monospace;fill:var(--gold)}
+.mid{fill:var(--mid)}
+.kafka path{fill:#231f20}
+@media(prefers-color-scheme:dark){
+ .kafka path{fill:#fff}
+ .pandas path[fill="#130754"]{fill:#fff}
+}
+.pieces,.flash{display:none}
+.cell{fill:var(--gold)}
+svg:target *{animation:none!important}
+svg:target .pieces,svg:target .flash{display:none}
+</style>
+<g class="in"><text x="2" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">~ $</text></g><g class="light"><text x="45" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">e</text></g><g class="light"><text x="55" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">x</text></g><g class="light"><text x="65" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">i</text></g><g class="light"><text x="75" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">t</text></g><g class="flash"><rect x="90" y="10" width="8" height="15" fill="var(--gold)"/></g><g class="flash"><rect x="90" y="10" width="8" height="15" fill="var(--gold)"/></g><g class="flash"><rect x="90" y="10" width="8" height="15" fill="var(--gold)"/></g><g class="in"><text x="125" y="23" class="mid" text-anchor="start" font-size="15" font-weight="450">Session closed</text></g>
+</svg>

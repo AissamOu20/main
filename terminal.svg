@@ -1,0 +1,53 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="370" height="32" viewBox="0 0 370 32" role="img">
+<title>End of session</title><style>
+svg{--ink:#20241f;--gold:#745829;--line:#b3b29f;--peak:#55391a;--mid:#505641}
+@media(prefers-color-scheme:dark){
+ svg{--ink:#f6f3e9;--gold:#c2a878;--line:#464c41;--peak:#fff0c8;--mid:#c4c7af}
+}
+text{font-family:system-ui,sans-serif;fill:var(--ink);font-variant-numeric:tabular-nums}
+.mono{font-family:Consolas,"Liberation Mono",monospace;fill:var(--gold)}
+.mid{fill:var(--mid)}
+.kafka path{fill:#231f20}
+@media(prefers-color-scheme:dark){
+ .kafka path{fill:#fff}
+ .pandas path[fill="#130754"]{fill:#fff}
+}
+.pieces,.flash{display:none}
+.cell{fill:var(--gold)}
+svg:target *{animation:none!important}
+svg:target .pieces,svg:target .flash{display:none}
+@keyframes settle{
+ 0%{opacity:.34;transform:translate(var(--x),var(--y)) scale(.75)}
+ 64%{opacity:1}
+ 100%{opacity:1;transform:translate(0,0)}
+}
+@keyframes assemble{
+ 0%{opacity:0;transform:translate(-12px,16px);fill:#c2a878}
+ 50%{opacity:1;fill:var(--peak)}
+ 100%{opacity:1;transform:translate(0,0);fill:var(--gold)}
+}
+@keyframes finish{from{opacity:0}to{opacity:1}}
+@keyframes land{
+ 0%{opacity:0;transform:translateY(14px) scale(.45)}
+ 70%{opacity:1;transform:translateY(-2px) scale(1.04)}
+ 100%{opacity:1;transform:none}
+}
+@keyframes arrive{from{opacity:0;transform:translate(-10px,5px)}}
+@keyframes pulse{0%,100%{opacity:0}40%,60%{opacity:1}}
+@keyframes grow{from{transform:scaleX(0)}}
+
+@media(prefers-reduced-motion:no-preference){
+ .pieces,.flash{display:inline}
+ .pieces{animation:finish .2s 2.04s reverse forwards}
+ .resolved{animation:finish .2s 2s both}
+ .tile{animation:settle .9s cubic-bezier(.33,0,.14,1) var(--t) both}
+ .cell{animation:assemble .5s ease-out var(--t) both}
+ .in,.bar,.flash,.logo,.light{transform-box:fill-box;transform-origin:center;animation:arrive .52s ease-out var(--t) both}
+ .bar{transform-origin:left center;animation-name:grow}
+ .flash{animation-name:pulse}
+ .logo{animation-name:land;animation-duration:.68s}
+ .light{animation-name:finish;animation-duration:.34s}
+}
+</style>
+<g class="in" style="--t:160ms"><text x="2" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">~ $</text></g><g class="light" style="--t:640ms"><text x="45" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">e</text></g><g class="light" style="--t:800ms"><text x="55" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">x</text></g><g class="light" style="--t:960ms"><text x="65" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">i</text></g><g class="light" style="--t:1120ms"><text x="75" y="23" class="mono" text-anchor="start" font-size="16" font-weight="450">t</text></g><g class="flash" style="--t:1240ms"><rect x="90" y="10" width="8" height="15" fill="var(--gold)"/></g><g class="flash" style="--t:1720ms"><rect x="90" y="10" width="8" height="15" fill="var(--gold)"/></g><g class="flash" style="--t:2200ms"><rect x="90" y="10" width="8" height="15" fill="var(--gold)"/></g><g class="in" style="--t:2720ms"><text x="125" y="23" class="mid" text-anchor="start" font-size="15" font-weight="450">Session closed</text></g>
+</svg>
